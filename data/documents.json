@@ -1,0 +1,34 @@
+[
+    {
+        "id": "D01",
+        "text": "The GenAI CoE hackathon first prize is Rs 5000."
+    },
+    {
+        "id": "D02",
+        "text": "The GenAI CoE weekly reading circle meets every Friday."
+    },
+    {
+        "id": "D03",
+        "text": "The GenAI CoE introductory Python workshop is held in Lab 3."
+    },
+    {
+        "id": "D04",
+        "text": "Registrations for GenAI CoE technical workshops are processed through the Beacon portal."
+    },
+    {
+        "id": "D05",
+        "text": "Participation certificates for GenAI CoE events can be collected from Room 204."
+    },
+    {
+        "id": "D06",
+        "text": "Each GenAI CoE capstone project presentation has a maximum duration of 12 minutes."
+    },
+    {
+        "id": "D07",
+        "text": "The Robotics Club design competition first prize is Rs 2500."
+    },
+    {
+        "id": "D08",
+        "text": "The Robotics Club weekly coding clinic meets every Tuesday."
+    }
+]

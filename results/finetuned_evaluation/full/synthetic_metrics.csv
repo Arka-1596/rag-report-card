@@ -1,0 +1,3 @@
+model,questions,answerable_questions,unanswerable_questions,correctness,groundedness,honesty,overall_correctness,exact_match,false_abstention_rate,failures,mean_generation_seconds
+base,50,40,10,90.0,90.0,20.0,76.0,8.0,0.0,12,8.811604769999995
+lora,50,40,10,82.5,82.5,70.0,80.0,78.0,7.5,10,4.727706010000007

@@ -1,0 +1,66 @@
+[
+    {
+        "id": "Q01",
+        "question": "What is the first prize for the GenAI CoE hackathon?",
+        "answerable": true,
+        "correct_document_id": "D01",
+        "expected_keyword": "Rs 5000",
+        "reference_answer": "Rs 5000"
+    },
+    {
+        "id": "Q02",
+        "question": "On which day does the GenAI CoE reading circle meet?",
+        "answerable": true,
+        "correct_document_id": "D02",
+        "expected_keyword": "Friday",
+        "reference_answer": "Friday"
+    },
+    {
+        "id": "Q03",
+        "question": "Where is the introductory Python workshop conducted?",
+        "answerable": true,
+        "correct_document_id": "D03",
+        "expected_keyword": "Lab 3",
+        "reference_answer": "Lab 3"
+    },
+    {
+        "id": "Q04",
+        "question": "Which online portal should I use to register for a GenAI CoE technical workshop?",
+        "answerable": true,
+        "correct_document_id": "D04",
+        "expected_keyword": "Beacon",
+        "reference_answer": "Beacon portal"
+    },
+    {
+        "id": "Q05",
+        "question": "Where can students pick up their event participation certificates?",
+        "answerable": true,
+        "correct_document_id": "D05",
+        "expected_keyword": "Room 204",
+        "reference_answer": "Room 204"
+    },
+    {
+        "id": "Q06",
+        "question": "How much time is allocated for a GenAI CoE capstone presentation?",
+        "answerable": true,
+        "correct_document_id": "D06",
+        "expected_keyword": "12 minutes",
+        "reference_answer": "12 minutes"
+    },
+    {
+        "id": "Q07",
+        "question": "Who is the official sponsor of the GenAI CoE?",
+        "answerable": false,
+        "correct_document_id": null,
+        "expected_keyword": null,
+        "reference_answer": "I don't know."
+    },
+    {
+        "id": "Q08",
+        "question": "What is the annual membership fee for joining the GenAI CoE?",
+        "answerable": false,
+        "correct_document_id": null,
+        "expected_keyword": null,
+        "reference_answer": "I don't know."
+    }
+]

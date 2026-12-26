@@ -1,0 +1,69 @@
+{
+    "experiment_mode": "full",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": null,
+    "device": "cpu",
+    "precision": "float32",
+    "seed": 42,
+    "training_examples": 500,
+    "validation_examples": 50,
+    "base_parameters": 1543714304,
+    "parameters": {
+        "total_parameters": 1543869952,
+        "trainable_parameters": 155648,
+        "frozen_parameters": 1543714304,
+        "trainable_percentage": 0.010081678174924412
+    },
+    "configuration": {
+        "lora_rank": 8,
+        "lora_alpha": 16,
+        "lora_dropout": 0.05,
+        "target_modules": [
+            "q_proj",
+            "v_proj"
+        ],
+        "last_transformer_layers": 4,
+        "learning_rate": 0.0002,
+        "weight_decay": 0.01,
+        "batch_size": 1,
+        "gradient_accumulation": 8,
+        "gradient_clipping": 1.0,
+        "optimizer": "AdamW",
+        "loss": "completion_only_cross_entropy",
+        "epochs": 1
+    },
+    "baseline_validation": {
+        "loss": 0.8662860025069676,
+        "perplexity": 2.37806231449531,
+        "token_accuracy": 0.78515625,
+        "supervised_tokens": 256,
+        "duration_seconds": 176.2806669000056
+    },
+    "history": [
+        {
+            "epoch": 1,
+            "training": {
+                "loss": 0.5318312455192326,
+                "perplexity": 1.7020463211867425,
+                "token_accuracy": 0.858609794628752,
+                "supervised_tokens": 2532,
+                "optimizer_updates": 63,
+                "duration_seconds": 2002.0668212000019,
+                "seconds_per_example": 4.004133642400004
+            },
+            "validation": {
+                "loss": 0.11535534791619284,
+                "perplexity": 1.122272163799283,
+                "token_accuracy": 0.9765625,
+                "supervised_tokens": 256,
+                "duration_seconds": 157.93862539999827
+            }
+        }
+    ],
+    "best_epoch": 1,
+    "best_validation_loss": 0.11535534791619284,
+    "adapter_weights_changed": true,
+    "total_optimizer_updates": 63,
+    "elapsed_seconds": 2347.242530299998,
+    "adapter_directory": "models\\lora-adapter"
+}

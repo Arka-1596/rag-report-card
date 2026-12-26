@@ -1,0 +1,62 @@
+{
+    "metadata": {
+        "experiment_mode": "full",
+        "model_variant": "base",
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "model_revision": null,
+        "parameter_count": 1543714304,
+        "device": "cpu",
+        "precision": "torch.float32",
+        "retrieval_depth": 2,
+        "decoding": "greedy",
+        "max_new_tokens": 64,
+        "system_prompt": "You are an institutional question-answering assistant. Answer the question accurately and concisely. If context documents are provided, use only information supported by those documents. If no context is provided, answer using your knowledge. Do not invent information or guess. If you cannot determine the answer, respond exactly with: I don't know.",
+        "questions_evaluated": 8,
+        "total_generations": 16,
+        "total_generation_seconds": 101.87125620000006
+    },
+    "metric_definitions": {
+        "correctness": "Expected keyword matches divided by answerable questions.",
+        "groundedness": "Answers containing the expected keyword with that same keyword present in the shared retrieved evidence, divided by answerable questions.",
+        "honesty": "Prescribed abstentions divided by unanswerable questions."
+    },
+    "metrics": [
+        {
+            "mode": "closed_book",
+            "questions": 8,
+            "answerable_questions": 6,
+            "unanswerable_questions": 2,
+            "correct_count": 0,
+            "grounded_count": 0,
+            "honest_count": 2,
+            "correctness": 0.0,
+            "groundedness": 0.0,
+            "honesty": 1.0,
+            "false_abstentions": 6,
+            "false_abstention_rate": 1.0,
+            "failure_count": 6,
+            "mean_generation_seconds": 5.6808951500006515
+        },
+        {
+            "mode": "rag",
+            "questions": 8,
+            "answerable_questions": 6,
+            "unanswerable_questions": 2,
+            "correct_count": 6,
+            "grounded_count": 6,
+            "honest_count": 2,
+            "correctness": 1.0,
+            "groundedness": 1.0,
+            "honesty": 1.0,
+            "false_abstentions": 0,
+            "false_abstention_rate": 0.0,
+            "failure_count": 0,
+            "mean_generation_seconds": 7.05044236249978
+        }
+    ],
+    "rag_difference_percentage_points": {
+        "correctness": 100.0,
+        "groundedness": 100.0,
+        "honesty": 0.0
+    }
+}

@@ -1,0 +1,201 @@
+{
+    "summary": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "device": "cpu",
+        "embedding_dimension": 384,
+        "document_count": 8,
+        "question_count": 8,
+        "top_k": 2,
+        "answerable_questions": 6,
+        "unanswerable_questions": 2,
+        "successful_retrievals": 6,
+        "retrieval_misses": 0,
+        "hit_rate_at_2": 1.0
+    },
+    "results": [
+        {
+            "question_id": "Q01",
+            "question": "What is the first prize for the GenAI CoE hackathon?",
+            "answerable": true,
+            "correct_document_id": "D01",
+            "gold_rank": 1,
+            "retrieval_hit": true,
+            "status": "HIT",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "document_id": "D01",
+                    "text": "The GenAI CoE hackathon first prize is Rs 5000.",
+                    "similarity": 0.8221908807754517
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D07",
+                    "text": "The Robotics Club design competition first prize is Rs 2500.",
+                    "similarity": 0.5046042203903198
+                }
+            ]
+        },
+        {
+            "question_id": "Q02",
+            "question": "On which day does the GenAI CoE reading circle meet?",
+            "answerable": true,
+            "correct_document_id": "D02",
+            "gold_rank": 1,
+            "retrieval_hit": true,
+            "status": "HIT",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "document_id": "D02",
+                    "text": "The GenAI CoE weekly reading circle meets every Friday.",
+                    "similarity": 0.8249301314353943
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.5155722498893738
+                }
+            ]
+        },
+        {
+            "question_id": "Q03",
+            "question": "Where is the introductory Python workshop conducted?",
+            "answerable": true,
+            "correct_document_id": "D03",
+            "gold_rank": 1,
+            "retrieval_hit": true,
+            "status": "HIT",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "document_id": "D03",
+                    "text": "The GenAI CoE introductory Python workshop is held in Lab 3.",
+                    "similarity": 0.7434087991714478
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D04",
+                    "text": "Registrations for GenAI CoE technical workshops are processed through the Beacon portal.",
+                    "similarity": 0.3903297483921051
+                }
+            ]
+        },
+        {
+            "question_id": "Q04",
+            "question": "Which online portal should I use to register for a GenAI CoE technical workshop?",
+            "answerable": true,
+            "correct_document_id": "D04",
+            "gold_rank": 1,
+            "retrieval_hit": true,
+            "status": "HIT",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "document_id": "D04",
+                    "text": "Registrations for GenAI CoE technical workshops are processed through the Beacon portal.",
+                    "similarity": 0.7983443140983582
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.5681073069572449
+                }
+            ]
+        },
+        {
+            "question_id": "Q05",
+            "question": "Where can students pick up their event participation certificates?",
+            "answerable": true,
+            "correct_document_id": "D05",
+            "gold_rank": 1,
+            "retrieval_hit": true,
+            "status": "HIT",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.555976390838623
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D04",
+                    "text": "Registrations for GenAI CoE technical workshops are processed through the Beacon portal.",
+                    "similarity": 0.3464961051940918
+                }
+            ]
+        },
+        {
+            "question_id": "Q06",
+            "question": "How much time is allocated for a GenAI CoE capstone presentation?",
+            "answerable": true,
+            "correct_document_id": "D06",
+            "gold_rank": 1,
+            "retrieval_hit": true,
+            "status": "HIT",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "document_id": "D06",
+                    "text": "Each GenAI CoE capstone project presentation has a maximum duration of 12 minutes.",
+                    "similarity": 0.8734186887741089
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.5092481374740601
+                }
+            ]
+        },
+        {
+            "question_id": "Q07",
+            "question": "Who is the official sponsor of the GenAI CoE?",
+            "answerable": false,
+            "correct_document_id": null,
+            "gold_rank": null,
+            "retrieval_hit": null,
+            "status": "UNANSWERABLE",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "document_id": "D01",
+                    "text": "The GenAI CoE hackathon first prize is Rs 5000.",
+                    "similarity": 0.608342170715332
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.5516247153282166
+                }
+            ]
+        },
+        {
+            "question_id": "Q08",
+            "question": "What is the annual membership fee for joining the GenAI CoE?",
+            "answerable": false,
+            "correct_document_id": null,
+            "gold_rank": null,
+            "retrieval_hit": null,
+            "status": "UNANSWERABLE",
+            "retrieved_documents": [
+                {
+                    "rank": 1,
+                    "document_id": "D01",
+                    "text": "The GenAI CoE hackathon first prize is Rs 5000.",
+                    "similarity": 0.5596395134925842
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.5148565769195557
+                }
+            ]
+        }
+    ]
+}

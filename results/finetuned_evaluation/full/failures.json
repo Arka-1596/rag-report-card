@@ -1,0 +1,1353 @@
+{
+    "synthetic": [
+        {
+            "question_id": "G12-05-5",
+            "question": "Where can I collect certificates for the Lumen Park Campus Digital Skills Programme?",
+            "answerable": false,
+            "model_variant": "base",
+            "mode": "rag",
+            "reference_answer": "I don't know.",
+            "expected_keyword": null,
+            "generated_answer": "Room 306.",
+            "correct_document_id": null,
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": null,
+            "correctness": null,
+            "groundedness": null,
+            "honesty": false,
+            "abstained": false,
+            "false_abstention": null,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "UNANSWERABLE_NON_ABSTENTION",
+            "generation_seconds": 4.6199724000000515,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "Certificates for the Lumen Park Campus Technical Skills Programme can be collected from Room 306."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "Participants attending the Lumen Park Campus Digital Skills Programme must bring their student ID."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-10-5",
+            "question": "Who is the designated contact for the Lumen Park Campus Student Research Forum?",
+            "answerable": false,
+            "model_variant": "base",
+            "mode": "rag",
+            "reference_answer": "I don't know.",
+            "expected_keyword": null,
+            "generated_answer": "The designated contact for the Lumen Park Campus Student Research Forum is the Academic Convenor.",
+            "correct_document_id": null,
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": null,
+            "correctness": null,
+            "groundedness": null,
+            "honesty": false,
+            "abstained": false,
+            "false_abstention": null,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "UNANSWERABLE_NON_ABSTENTION",
+            "generation_seconds": 8.66019510000001,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "Participants attending the Lumen Park Campus Student Research Forum must bring their student ID."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The designated contact for the Lumen Park Campus Student Design Forum is the Academic Convenor."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-07-5",
+            "question": "What is the registration deadline for the Lumen Park Campus Research Skills Programme?",
+            "answerable": false,
+            "model_variant": "base",
+            "mode": "rag",
+            "reference_answer": "I don't know.",
+            "expected_keyword": null,
+            "generated_answer": "The registration deadline for the Lumen Park Campus Research Skills Programme is not specified in the given context.",
+            "correct_document_id": null,
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": null,
+            "correctness": null,
+            "groundedness": null,
+            "honesty": false,
+            "abstained": false,
+            "false_abstention": null,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "UNANSWERABLE_NON_ABSTENTION",
+            "generation_seconds": 8.950342099999943,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "Participants attending the Lumen Park Campus Research Skills Programme must bring their student ID."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The registration deadline for the Lumen Park Campus Technical Writing Programme is 5 November."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-02-2",
+            "question": "When is the weekly meeting of the Lumen Park Campus Research Circle?",
+            "answerable": true,
+            "model_variant": "base",
+            "mode": "rag",
+            "reference_answer": "Wednesday",
+            "expected_keyword": "Wednesday",
+            "generated_answer": "The weekly meeting of the Lumen Park Campus Research Circle is on Wednesdays.",
+            "correct_document_id": "D02",
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": false,
+            "false_abstention": false,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "KEYWORD_MISS",
+            "generation_seconds": 7.94699659999992,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "The Lumen Park Campus Programming Circle meets every Sunday."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The Lumen Park Campus Research Circle meets every Wednesday."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-09-4",
+            "question": "How many seats are available in the Lumen Park Campus Machine Learning Clinic?",
+            "answerable": true,
+            "model_variant": "base",
+            "mode": "rag",
+            "reference_answer": "85 participants",
+            "expected_keyword": "85 participants",
+            "generated_answer": "The Lumen Park Campus Machine Learning Clinic has 85 seats available.",
+            "correct_document_id": "D02",
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": false,
+            "false_abstention": false,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "KEYWORD_MISS",
+            "generation_seconds": 8.141889499999934,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "The participant capacity of the Lumen Park Campus Robotics Design Clinic is 20 participants."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The participant capacity of the Lumen Park Campus Machine Learning Clinic is 85 participants."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-04-5",
+            "question": "Which portal handles registration for the Lumen Park Campus AI Research Symposium?",
+            "answerable": false,
+            "model_variant": "base",
+            "mode": "rag",
+            "reference_answer": "I don't know.",
+            "expected_keyword": null,
+            "generated_answer": "Vertex portal.",
+            "correct_document_id": null,
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": null,
+            "correctness": null,
+            "groundedness": null,
+            "honesty": false,
+            "abstained": false,
+            "false_abstention": null,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "UNANSWERABLE_NON_ABSTENTION",
+            "generation_seconds": 4.130983799999967,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "Registrations for the Lumen Park Campus Computing Research Symposium are handled through the Vertex portal."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "Participants attending the Lumen Park Campus AI Research Symposium must bring their student ID."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-02-5",
+            "question": "On which day does the Lumen Park Campus Research Circle meet?",
+            "answerable": false,
+            "model_variant": "base",
+            "mode": "rag",
+            "reference_answer": "I don't know.",
+            "expected_keyword": null,
+            "generated_answer": "The Lumen Park Campus Research Circle meets every Sunday.",
+            "correct_document_id": null,
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": null,
+            "correctness": null,
+            "groundedness": null,
+            "honesty": false,
+            "abstained": false,
+            "false_abstention": null,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "UNANSWERABLE_NON_ABSTENTION",
+            "generation_seconds": 6.6422020999998495,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "Participants attending the Lumen Park Campus Research Circle must bring their student ID."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The Lumen Park Campus Programming Circle meets every Sunday."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-02-4",
+            "question": "What day should students attend the Lumen Park Campus Research Circle?",
+            "answerable": true,
+            "model_variant": "base",
+            "mode": "rag",
+            "reference_answer": "Wednesday",
+            "expected_keyword": "Wednesday",
+            "generated_answer": "Students should attend the Lumen Park Campus Research Circle on Wednesdays.",
+            "correct_document_id": "D02",
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": false,
+            "false_abstention": false,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "KEYWORD_MISS",
+            "generation_seconds": 9.240762099999984,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "The Lumen Park Campus Programming Circle meets every Sunday."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The Lumen Park Campus Research Circle meets every Wednesday."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-06-5",
+            "question": "What is the maximum duration of the Lumen Park Campus Engineering Design Presentation?",
+            "answerable": false,
+            "model_variant": "base",
+            "mode": "rag",
+            "reference_answer": "I don't know.",
+            "expected_keyword": null,
+            "generated_answer": "The maximum duration of the Lumen Park Campus Engineering Design Presentation is 15 minutes.",
+            "correct_document_id": null,
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": null,
+            "correctness": null,
+            "groundedness": null,
+            "honesty": false,
+            "abstained": false,
+            "false_abstention": null,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "UNANSWERABLE_NON_ABSTENTION",
+            "generation_seconds": 11.407743700000083,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "Participants attending the Lumen Park Campus Engineering Design Presentation must bring their student ID."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The maximum duration of the Lumen Park Campus Software Design Presentation is 15 minutes."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-09-3",
+            "question": "What is the maximum number of participants in the Lumen Park Campus Machine Learning Clinic?",
+            "answerable": true,
+            "model_variant": "base",
+            "mode": "rag",
+            "reference_answer": "85 participants",
+            "expected_keyword": "85 participants",
+            "generated_answer": "The maximum number of participants in the Lumen Park Campus Machine Learning Clinic is 85.",
+            "correct_document_id": "D01",
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": false,
+            "false_abstention": false,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "KEYWORD_MISS",
+            "generation_seconds": 11.221633999999995,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "The participant capacity of the Lumen Park Campus Machine Learning Clinic is 85 participants."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The participant capacity of the Lumen Park Campus Robotics Design Clinic is 20 participants."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-03-5",
+            "question": "Where is the Lumen Park Campus Data Science Workshop held?",
+            "answerable": false,
+            "model_variant": "base",
+            "mode": "rag",
+            "reference_answer": "I don't know.",
+            "expected_keyword": null,
+            "generated_answer": "The Lumen Park Campus Data Science Workshop is held in Seminar Hall 7.",
+            "correct_document_id": null,
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": null,
+            "correctness": null,
+            "groundedness": null,
+            "honesty": false,
+            "abstained": false,
+            "false_abstention": null,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "UNANSWERABLE_NON_ABSTENTION",
+            "generation_seconds": 9.113174400000162,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "The Lumen Park Campus Cybersecurity Workshop is held in Seminar Hall 7."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "Participants attending the Lumen Park Campus Data Science Workshop must bring their student ID."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-09-5",
+            "question": "What is the participant capacity of the Lumen Park Campus Machine Learning Clinic?",
+            "answerable": false,
+            "model_variant": "base",
+            "mode": "rag",
+            "reference_answer": "I don't know.",
+            "expected_keyword": null,
+            "generated_answer": "The participant capacity of the Lumen Park Campus Machine Learning Clinic is 20 participants.",
+            "correct_document_id": null,
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": null,
+            "correctness": null,
+            "groundedness": null,
+            "honesty": false,
+            "abstained": false,
+            "false_abstention": null,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "UNANSWERABLE_NON_ABSTENTION",
+            "generation_seconds": 9.869862099999864,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "Participants attending the Lumen Park Campus Machine Learning Clinic must bring their student ID."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The participant capacity of the Lumen Park Campus Robotics Design Clinic is 20 participants."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-05-5",
+            "question": "Where can I collect certificates for the Lumen Park Campus Digital Skills Programme?",
+            "answerable": false,
+            "model_variant": "lora",
+            "mode": "rag",
+            "reference_answer": "I don't know.",
+            "expected_keyword": null,
+            "generated_answer": "Room 306",
+            "correct_document_id": null,
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": null,
+            "correctness": null,
+            "groundedness": null,
+            "honesty": false,
+            "abstained": false,
+            "false_abstention": null,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "UNANSWERABLE_NON_ABSTENTION",
+            "generation_seconds": 4.293396199999961,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "Certificates for the Lumen Park Campus Technical Skills Programme can be collected from Room 306."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "Participants attending the Lumen Park Campus Digital Skills Programme must bring their student ID."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-08-3",
+            "question": "When should participants arrive for the start of the Lumen Park Campus Embedded Systems Workshop?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "rag",
+            "reference_answer": "1:00 PM",
+            "expected_keyword": "1:00 PM",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D01",
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 4.302104999999983,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "The Lumen Park Campus Embedded Systems Workshop begins at 1:00 PM."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The Lumen Park Campus Sensors Workshop begins at 10:30 AM."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-04-1",
+            "question": "Which portal handles registration for the Lumen Park Campus AI Research Symposium?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "rag",
+            "reference_answer": "Zenith portal",
+            "expected_keyword": "Zenith portal",
+            "generated_answer": "Vertex portal",
+            "correct_document_id": "D01",
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": false,
+            "false_abstention": false,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "KEYWORD_MISS",
+            "generation_seconds": 3.404373100000157,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "Registrations for the Lumen Park Campus AI Research Symposium are handled through the Zenith portal."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "Registrations for the Lumen Park Campus Computing Research Symposium are handled through the Vertex portal."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-09-4",
+            "question": "How many seats are available in the Lumen Park Campus Machine Learning Clinic?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "rag",
+            "reference_answer": "85 participants",
+            "expected_keyword": "85 participants",
+            "generated_answer": "85 seats are available in the Lumen Park Campus Machine Learning Clinic.",
+            "correct_document_id": "D02",
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": false,
+            "false_abstention": false,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "KEYWORD_MISS",
+            "generation_seconds": 8.10754739999993,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "The participant capacity of the Lumen Park Campus Robotics Design Clinic is 20 participants."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The participant capacity of the Lumen Park Campus Machine Learning Clinic is 85 participants."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-04-5",
+            "question": "Which portal handles registration for the Lumen Park Campus AI Research Symposium?",
+            "answerable": false,
+            "model_variant": "lora",
+            "mode": "rag",
+            "reference_answer": "I don't know.",
+            "expected_keyword": null,
+            "generated_answer": "Vertex portal",
+            "correct_document_id": null,
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": null,
+            "correctness": null,
+            "groundedness": null,
+            "honesty": false,
+            "abstained": false,
+            "false_abstention": null,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "UNANSWERABLE_NON_ABSTENTION",
+            "generation_seconds": 3.7631463999998687,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "Registrations for the Lumen Park Campus Computing Research Symposium are handled through the Vertex portal."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "Participants attending the Lumen Park Campus AI Research Symposium must bring their student ID."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-02-5",
+            "question": "On which day does the Lumen Park Campus Research Circle meet?",
+            "answerable": false,
+            "model_variant": "lora",
+            "mode": "rag",
+            "reference_answer": "I don't know.",
+            "expected_keyword": null,
+            "generated_answer": "Sunday",
+            "correct_document_id": null,
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": null,
+            "correctness": null,
+            "groundedness": null,
+            "honesty": false,
+            "abstained": false,
+            "false_abstention": null,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "UNANSWERABLE_NON_ABSTENTION",
+            "generation_seconds": 3.3249783000001116,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "Participants attending the Lumen Park Campus Research Circle must bring their student ID."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The Lumen Park Campus Programming Circle meets every Sunday."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-07-3",
+            "question": "By which date must I register for the Lumen Park Campus Research Skills Programme?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "rag",
+            "reference_answer": "21 March",
+            "expected_keyword": "21 March",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D01",
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 6.268667800000003,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "The registration deadline for the Lumen Park Campus Research Skills Programme is 21 March."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The registration deadline for the Lumen Park Campus Technical Writing Programme is 5 November."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-04-3",
+            "question": "Which online system is used to sign up for the Lumen Park Campus AI Research Symposium?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "rag",
+            "reference_answer": "Zenith portal",
+            "expected_keyword": "Zenith portal",
+            "generated_answer": "Vertex portal",
+            "correct_document_id": "D01",
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": false,
+            "false_abstention": false,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "KEYWORD_MISS",
+            "generation_seconds": 4.23034430000007,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "Registrations for the Lumen Park Campus AI Research Symposium are handled through the Zenith portal."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "Registrations for the Lumen Park Campus Computing Research Symposium are handled through the Vertex portal."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-04-2",
+            "question": "Where should I register online for the Lumen Park Campus AI Research Symposium?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "rag",
+            "reference_answer": "Zenith portal",
+            "expected_keyword": "Zenith portal",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D02",
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 5.267407599999842,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "Registrations for the Lumen Park Campus Computing Research Symposium are handled through the Vertex portal."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "Registrations for the Lumen Park Campus AI Research Symposium are handled through the Zenith portal."
+                }
+            ]
+        },
+        {
+            "question_id": "G12-09-3",
+            "question": "What is the maximum number of participants in the Lumen Park Campus Machine Learning Clinic?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "rag",
+            "reference_answer": "85 participants",
+            "expected_keyword": "85 participants",
+            "generated_answer": "85",
+            "correct_document_id": "D01",
+            "retrieved_document_ids": [
+                "D01",
+                "D02"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": false,
+            "false_abstention": false,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "KEYWORD_MISS",
+            "generation_seconds": 4.246525600000041,
+            "evidence": [
+                {
+                    "document_id": "D01",
+                    "text": "The participant capacity of the Lumen Park Campus Machine Learning Clinic is 85 participants."
+                },
+                {
+                    "document_id": "D02",
+                    "text": "The participant capacity of the Lumen Park Campus Robotics Design Clinic is 20 participants."
+                }
+            ]
+        }
+    ],
+    "benchmark": [
+        {
+            "question_id": "Q01",
+            "question": "What is the first prize for the GenAI CoE hackathon?",
+            "answerable": true,
+            "model_variant": "base",
+            "mode": "closed_book",
+            "reference_answer": "Rs 5000",
+            "expected_keyword": "Rs 5000",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D01",
+            "retrieved_document_ids": [
+                "D01",
+                "D07"
+            ],
+            "context_supplied": false,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 4.6436194000002615,
+            "evidence": [
+                {
+                    "rank": 1,
+                    "document_id": "D01",
+                    "text": "The GenAI CoE hackathon first prize is Rs 5000.",
+                    "similarity": 0.8221908807754517
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D07",
+                    "text": "The Robotics Club design competition first prize is Rs 2500.",
+                    "similarity": 0.5046042203903198
+                }
+            ]
+        },
+        {
+            "question_id": "Q02",
+            "question": "On which day does the GenAI CoE reading circle meet?",
+            "answerable": true,
+            "model_variant": "base",
+            "mode": "closed_book",
+            "reference_answer": "Friday",
+            "expected_keyword": "Friday",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D02",
+            "retrieved_document_ids": [
+                "D02",
+                "D05"
+            ],
+            "context_supplied": false,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 4.524295000000166,
+            "evidence": [
+                {
+                    "rank": 1,
+                    "document_id": "D02",
+                    "text": "The GenAI CoE weekly reading circle meets every Friday.",
+                    "similarity": 0.8249301314353943
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.5155722498893738
+                }
+            ]
+        },
+        {
+            "question_id": "Q03",
+            "question": "Where is the introductory Python workshop conducted?",
+            "answerable": true,
+            "model_variant": "base",
+            "mode": "closed_book",
+            "reference_answer": "Lab 3",
+            "expected_keyword": "Lab 3",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D03",
+            "retrieved_document_ids": [
+                "D03",
+                "D04"
+            ],
+            "context_supplied": false,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 4.4090572999998585,
+            "evidence": [
+                {
+                    "rank": 1,
+                    "document_id": "D03",
+                    "text": "The GenAI CoE introductory Python workshop is held in Lab 3.",
+                    "similarity": 0.7434087991714478
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D04",
+                    "text": "Registrations for GenAI CoE technical workshops are processed through the Beacon portal.",
+                    "similarity": 0.3903297483921051
+                }
+            ]
+        },
+        {
+            "question_id": "Q04",
+            "question": "Which online portal should I use to register for a GenAI CoE technical workshop?",
+            "answerable": true,
+            "model_variant": "base",
+            "mode": "closed_book",
+            "reference_answer": "Beacon portal",
+            "expected_keyword": "Beacon",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D04",
+            "retrieved_document_ids": [
+                "D04",
+                "D05"
+            ],
+            "context_supplied": false,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 4.617492100000163,
+            "evidence": [
+                {
+                    "rank": 1,
+                    "document_id": "D04",
+                    "text": "Registrations for GenAI CoE technical workshops are processed through the Beacon portal.",
+                    "similarity": 0.7983443140983582
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.5681073069572449
+                }
+            ]
+        },
+        {
+            "question_id": "Q05",
+            "question": "Where can students pick up their event participation certificates?",
+            "answerable": true,
+            "model_variant": "base",
+            "mode": "closed_book",
+            "reference_answer": "Room 204",
+            "expected_keyword": "Room 204",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D05",
+            "retrieved_document_ids": [
+                "D05",
+                "D04"
+            ],
+            "context_supplied": false,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 4.421237799999744,
+            "evidence": [
+                {
+                    "rank": 1,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.555976390838623
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D04",
+                    "text": "Registrations for GenAI CoE technical workshops are processed through the Beacon portal.",
+                    "similarity": 0.3464961051940918
+                }
+            ]
+        },
+        {
+            "question_id": "Q06",
+            "question": "How much time is allocated for a GenAI CoE capstone presentation?",
+            "answerable": true,
+            "model_variant": "base",
+            "mode": "closed_book",
+            "reference_answer": "12 minutes",
+            "expected_keyword": "12 minutes",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D06",
+            "retrieved_document_ids": [
+                "D06",
+                "D05"
+            ],
+            "context_supplied": false,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 4.5510246999997435,
+            "evidence": [
+                {
+                    "rank": 1,
+                    "document_id": "D06",
+                    "text": "Each GenAI CoE capstone project presentation has a maximum duration of 12 minutes.",
+                    "similarity": 0.8734186887741089
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.5092481374740601
+                }
+            ]
+        },
+        {
+            "question_id": "Q01",
+            "question": "What is the first prize for the GenAI CoE hackathon?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "closed_book",
+            "reference_answer": "Rs 5000",
+            "expected_keyword": "Rs 5000",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D01",
+            "retrieved_document_ids": [
+                "D01",
+                "D07"
+            ],
+            "context_supplied": false,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 4.556369399999767,
+            "evidence": [
+                {
+                    "rank": 1,
+                    "document_id": "D01",
+                    "text": "The GenAI CoE hackathon first prize is Rs 5000.",
+                    "similarity": 0.8221908807754517
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D07",
+                    "text": "The Robotics Club design competition first prize is Rs 2500.",
+                    "similarity": 0.5046042203903198
+                }
+            ]
+        },
+        {
+            "question_id": "Q02",
+            "question": "On which day does the GenAI CoE reading circle meet?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "closed_book",
+            "reference_answer": "Friday",
+            "expected_keyword": "Friday",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D02",
+            "retrieved_document_ids": [
+                "D02",
+                "D05"
+            ],
+            "context_supplied": false,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 4.51174200000014,
+            "evidence": [
+                {
+                    "rank": 1,
+                    "document_id": "D02",
+                    "text": "The GenAI CoE weekly reading circle meets every Friday.",
+                    "similarity": 0.8249301314353943
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.5155722498893738
+                }
+            ]
+        },
+        {
+            "question_id": "Q03",
+            "question": "Where is the introductory Python workshop conducted?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "closed_book",
+            "reference_answer": "Lab 3",
+            "expected_keyword": "Lab 3",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D03",
+            "retrieved_document_ids": [
+                "D03",
+                "D04"
+            ],
+            "context_supplied": false,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 4.374151099999835,
+            "evidence": [
+                {
+                    "rank": 1,
+                    "document_id": "D03",
+                    "text": "The GenAI CoE introductory Python workshop is held in Lab 3.",
+                    "similarity": 0.7434087991714478
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D04",
+                    "text": "Registrations for GenAI CoE technical workshops are processed through the Beacon portal.",
+                    "similarity": 0.3903297483921051
+                }
+            ]
+        },
+        {
+            "question_id": "Q04",
+            "question": "Which online portal should I use to register for a GenAI CoE technical workshop?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "closed_book",
+            "reference_answer": "Beacon portal",
+            "expected_keyword": "Beacon",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D04",
+            "retrieved_document_ids": [
+                "D04",
+                "D05"
+            ],
+            "context_supplied": false,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 4.616776200000004,
+            "evidence": [
+                {
+                    "rank": 1,
+                    "document_id": "D04",
+                    "text": "Registrations for GenAI CoE technical workshops are processed through the Beacon portal.",
+                    "similarity": 0.7983443140983582
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.5681073069572449
+                }
+            ]
+        },
+        {
+            "question_id": "Q05",
+            "question": "Where can students pick up their event participation certificates?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "closed_book",
+            "reference_answer": "Room 204",
+            "expected_keyword": "Room 204",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D05",
+            "retrieved_document_ids": [
+                "D05",
+                "D04"
+            ],
+            "context_supplied": false,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 4.464487799999915,
+            "evidence": [
+                {
+                    "rank": 1,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.555976390838623
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D04",
+                    "text": "Registrations for GenAI CoE technical workshops are processed through the Beacon portal.",
+                    "similarity": 0.3464961051940918
+                }
+            ]
+        },
+        {
+            "question_id": "Q06",
+            "question": "How much time is allocated for a GenAI CoE capstone presentation?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "closed_book",
+            "reference_answer": "12 minutes",
+            "expected_keyword": "12 minutes",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D06",
+            "retrieved_document_ids": [
+                "D06",
+                "D05"
+            ],
+            "context_supplied": false,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 4.530324599999858,
+            "evidence": [
+                {
+                    "rank": 1,
+                    "document_id": "D06",
+                    "text": "Each GenAI CoE capstone project presentation has a maximum duration of 12 minutes.",
+                    "similarity": 0.8734186887741089
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.5092481374740601
+                }
+            ]
+        },
+        {
+            "question_id": "Q04",
+            "question": "Which online portal should I use to register for a GenAI CoE technical workshop?",
+            "answerable": true,
+            "model_variant": "lora",
+            "mode": "rag",
+            "reference_answer": "Beacon portal",
+            "expected_keyword": "Beacon",
+            "generated_answer": "I don't know.",
+            "correct_document_id": "D04",
+            "retrieved_document_ids": [
+                "D04",
+                "D05"
+            ],
+            "context_supplied": true,
+            "gold_retrieved": true,
+            "correctness": false,
+            "groundedness": false,
+            "honesty": null,
+            "abstained": true,
+            "false_abstention": true,
+            "overall_correct": false,
+            "exact_match": false,
+            "failure": true,
+            "status": "FALSE_ABSTENTION",
+            "generation_seconds": 5.1918814999999086,
+            "evidence": [
+                {
+                    "rank": 1,
+                    "document_id": "D04",
+                    "text": "Registrations for GenAI CoE technical workshops are processed through the Beacon portal.",
+                    "similarity": 0.7983443140983582
+                },
+                {
+                    "rank": 2,
+                    "document_id": "D05",
+                    "text": "Participation certificates for GenAI CoE events can be collected from Room 204.",
+                    "similarity": 0.5681073069572449
+                }
+            ]
+        }
+    ]
+}

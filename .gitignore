@@ -1,0 +1,44 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local model caches
+.cache/
+huggingface/
+hf_cache/
+
+# Ignore model directories except the final adapter
+/models/*
+!/models/lora-adapter/
+!/models/lora-adapter/**
+
+# Exclude smoke-test results
+/results/**/smoke/
+
+# Notebook checkpoints
+.ipynb_checkpoints/

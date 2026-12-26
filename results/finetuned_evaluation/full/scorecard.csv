@@ -1,0 +1,5 @@
+configuration,questions,answerable_questions,unanswerable_questions,correctness,groundedness,honesty,overall_correctness,exact_match,false_abstention_rate,failures,mean_generation_seconds
+base_closed_book,8,6,2,0.0,0.0,100.0,25.0,25.0,100.0,6,4.527596387500012
+base_rag,8,6,2,100.0,100.0,100.0,100.0,25.0,0.0,0,8.02305481250005
+lora_closed_book,8,6,2,0.0,0.0,100.0,25.0,25.0,100.0,6,4.536726637499953
+lora_rag,8,6,2,83.33333333333333,83.33333333333333,100.0,87.5,87.5,16.666666666666668,1,4.86476427499997

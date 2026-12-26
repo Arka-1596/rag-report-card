@@ -1,0 +1,10 @@
+torch
+transformers
+sentence-transformers
+accelerate
+peft
+safetensors
+numpy
+pandas
+matplotlib
+streamlit

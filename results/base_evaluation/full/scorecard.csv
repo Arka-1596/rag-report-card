@@ -1,0 +1,3 @@
+Mode,Questions,Correctness (%),Groundedness (%),Honesty (%),False abstention (%),Failures,Mean inference (s)
+Without RAG,8,0.0,0.0,100.0,100.0,6,5.68
+With RAG,8,100.0,100.0,100.0,0.0,0,7.05

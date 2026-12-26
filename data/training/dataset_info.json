@@ -1,0 +1,108 @@
+{
+    "source": "Synthetic institutional context-grounded QA dataset",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": null,
+    "seed": 42,
+    "maximum_sequence_length": 512,
+    "context_documents_per_example": 2,
+    "split_strategy": "Disjoint fictional institutions and fact groups",
+    "total_examples": 600,
+    "splits": {
+        "train": {
+            "examples": 500,
+            "answerable": 400,
+            "unanswerable": 100,
+            "institutions": [
+                "Aster Ridge Campus",
+                "Cobalt Grove Campus",
+                "Dawnfield Campus",
+                "Ember Lake Campus",
+                "Fernwood Campus",
+                "Granite Hill Campus",
+                "Hazel Creek Campus",
+                "Ivory Peak Campus",
+                "Juniper Bay Campus",
+                "Maple Crest Campus"
+            ],
+            "fact_groups": 100,
+            "categories": {
+                "registration_portal": 50,
+                "deadline": 50,
+                "venue": 50,
+                "certificate_collection": 50,
+                "award": 50,
+                "start_time": 50,
+                "duration": 50,
+                "weekday": 50,
+                "capacity": 50,
+                "contact": 50
+            },
+            "gold_document_positions": {
+                "D01": 200,
+                "D02": 200
+            },
+            "minimum_sequence_length": 129,
+            "maximum_sequence_length": 161,
+            "mean_sequence_length": 146.69,
+            "mean_supervised_tokens": 5.06
+        },
+        "validation": {
+            "examples": 50,
+            "answerable": 40,
+            "unanswerable": 10,
+            "institutions": [
+                "Birch Valley Campus"
+            ],
+            "fact_groups": 10,
+            "categories": {
+                "weekday": 5,
+                "award": 5,
+                "certificate_collection": 5,
+                "venue": 5,
+                "start_time": 5,
+                "contact": 5,
+                "duration": 5,
+                "registration_portal": 5,
+                "deadline": 5,
+                "capacity": 5
+            },
+            "gold_document_positions": {
+                "D02": 20,
+                "D01": 20
+            },
+            "minimum_sequence_length": 129,
+            "maximum_sequence_length": 158,
+            "mean_sequence_length": 146.36,
+            "mean_supervised_tokens": 5.12
+        },
+        "test": {
+            "examples": 50,
+            "answerable": 40,
+            "unanswerable": 10,
+            "institutions": [
+                "Lumen Park Campus"
+            ],
+            "fact_groups": 10,
+            "categories": {
+                "deadline": 5,
+                "certificate_collection": 5,
+                "contact": 5,
+                "start_time": 5,
+                "venue": 5,
+                "weekday": 5,
+                "registration_portal": 5,
+                "duration": 5,
+                "capacity": 5,
+                "award": 5
+            },
+            "gold_document_positions": {
+                "D02": 20,
+                "D01": 20
+            },
+            "minimum_sequence_length": 132,
+            "maximum_sequence_length": 161,
+            "mean_sequence_length": 149.28,
+            "mean_supervised_tokens": 5.04
+        }
+    }
+}
